@@ -72,19 +72,19 @@
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
       <!-- Project 1 -->
       <div class="bg-white shadow-xl rounded-2xl overflow-hidden hover:shadow-2xl transition">
-        <img src="https://via.placeholder.com/600x350" alt="Projet 1" class="w-full">
+        <img src="subvention.jpeg" alt="Projet 1" class="w-full h-56 object-cover object-top">
         <div class="p-6">
           <h4 class="font-bold text-2xl mb-3">Site Vitrine</h4>
-          <p class="text-gray-600 mb-4">Un site de gestion pour petit commerçant.</p>
+          <p class="text-gray-600 mb-4">Un site de demande pour suvbention d'un projet.</p>
           <a href="#" class="text-indigo-600 font-semibold hover:underline">Voir le projet</a>
         </div>
       </div>
 
       <!-- Project 2 -->
       <div class="bg-white shadow-xl rounded-2xl overflow-hidden hover:shadow-2xl transition">
-        <img src="https://via.placeholder.com/600x350" alt="Projet 2" class="w-full">
+        <img src="billeterie.jpeg" alt="Projet 2" class="w-full h-56 object-cover object-top">
         <div class="p-6">
-          <h4 class="font-bold text-2xl mb-3">. Site de billetterie en ligne</h4>
+          <h4 class="font-bold text-2xl mb-3">Site de billetterie en ligne</h4>
           <p class="text-gray-600 mb-4">Un site pour gestion des tickets de match.</p>
           <a href="#" class="text-indigo-600 font-semibold hover:underline">Voir le projet</a>
         </div>
@@ -92,10 +92,28 @@
 
       <!-- Project 3 -->
       <div class="bg-white shadow-xl rounded-2xl overflow-hidden hover:shadow-2xl transition">
-        <img src="https://via.placeholder.com/600x350" alt="Projet 3" class="w-full">
+        <img src="gest_ecole.jpeg" alt="Projet 3" class="w-full h-56 object-cover object-top">
         <div class="p-6">
           <h4 class="font-bold text-2xl mb-3">Site gestion d'école</h4>
           <p class="text-gray-600 mb-4">Site gestionnaire d'école.</p>
+          <a href="#" class="text-indigo-600 font-semibold hover:underline">Voir le projet</a>
+        </div>
+      </div>
+      <!-- Project 4 -->
+      <div class="bg-white shadow-xl rounded-2xl overflow-hidden hover:shadow-2xl transition">
+        <img src="voyage.jpeg" alt="Projet 4" class="w-full h-56 object-cover object-top">
+        <div class="p-6">
+          <h4 class="font-bold text-2xl mb-3">Site de voyage</h4>
+          <p class="text-gray-600 mb-4">Site pour rechercher et réserver des voyages.</p>
+          <a href="#" class="text-indigo-600 font-semibold hover:underline">Voir le projet</a>
+        </div>
+      </div>
+      <!-- Project 5 -->
+      <div class="bg-white shadow-xl rounded-2xl overflow-hidden hover:shadow-2xl transition">
+        <img src="portfolio.jpeg" alt="Projet 5" class="w-full h-56 object-cover object-top">
+        <div class="p-6">
+          <h4 class="font-bold text-2xl mb-3">Site pour portfolio</h4>
+          <p class="text-gray-600 mb-4">Portfolio realiser lors de travaux pratiques.</p>
           <a href="#" class="text-indigo-600 font-semibold hover:underline">Voir le projet</a>
         </div>
       </div>
@@ -177,6 +195,28 @@
 <script src="https://unpkg.com/lucide@latest"></script>
 <script>
   lucide.createIcons();
+</script>
+
+<!-- Modal pour agrandir l'image -->
+<div id="img-modal" class="fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center z-50 hidden">
+  <img id="modal-img" src="" alt="Image projet agrandie" class="max-w-full max-h-full rounded-xl shadow-2xl">
+</div>
+
+<script>
+  // Script pour ouvrir le modal d'image
+  document.querySelectorAll('img').forEach(img => {
+    img.addEventListener('click', () => {
+      document.getElementById('modal-img').src = img.src;
+      document.getElementById('img-modal').classList.remove('hidden');
+    });
+  });
+
+  // Script pour fermer le modal d'image en cliquant en dehors de l'image
+  document.getElementById('img-modal').addEventListener('click', (e) => {
+    if (e.target !== document.getElementById('modal-img')) {
+      document.getElementById('img-modal').classList.add('hidden');
+    }
+  });
 </script>
 </body>
 </html>
